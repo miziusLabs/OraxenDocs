@@ -4,6 +4,7 @@ description: "Creating custom items using Oraxen."
 ---
 
 import { Callout } from '@site/src/components/Compat'
+import Tooltip from '@site/src/components/Tooltip'
 
 # 🗡️ Items
 
@@ -45,15 +46,25 @@ Items are configured in `.yml` files in the `plugins/Oraxen/items` folder.
   ]}
 />
 
+```yml
+my_item: # The item id, referenced everywhere as "my_item".
+  material: PAPER  # The vanilla material the item is built on.
+  ... # Properties → Name, lore, enchantments, potion effects.
+  components: # Components → Armor, durabilty, foods.
+    ...
+  pack: # Appearance → What the item looks like.
+    ...
+  mechanics: # Mechanics → Plugin driven features such as blocks, tridents and furniture.
+```
+
 ### Properties
 Properties define an item’s built-in metadata in Oraxen, such as its material, display name, lore, flags, enchantments, and other vanilla item data.
 
 ### Components
-Components define modern vanilla item behavior in Oraxen, such as food values, durability, equipping, stack size, cooldowns, and custom tooltip or model settings.
+Components define modern vanilla item behavior in Oraxen. Manage <Highlight color="#1877F2" to="https://minecraft.wiki/w/Item_components">**Item components**</Highlight> which Minecraft uses for cooldowns, stack sizes, durability, foods and more.
 
-<Callout type="note">
-  Even though Components are used in the backend along with resource pack generation, item appearance is mostly controlled through the `pack` section instead of the `components` section.
-</Callout>
+### Appearance
+Appearance defines how an item looks in Minecraft using custom models and textures. Oraxen includes these assets in the generated resource pack and assigns the configured model to the item's base material.
 
 ### Mechanics
-Mechanics are "abilities" that allow items to perform actions or have special effects when used.
+Mechanics are "abilities" that allow items to perform actions or have special effects when used, such as Furniture, Blocks, Tridents.

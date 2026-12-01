@@ -3,7 +3,7 @@ title: "📘 Introduction"
 description: "Introduction to Oraxen and the Oraxen documentation."
 ---
 
-import { Callout } from '@site/src/components/Compat'
+import { Tabs } from '@site/src/components/Compat'
 import Tooltip from '@site/src/components/Tooltip'
 import Ping from '@site/src/components/Ping'
 
@@ -12,9 +12,6 @@ import Ping from '@site/src/components/Ping'
 ## Overview
 Oraxen allows you to customize your Minecraft server by allowing the creation of new blocks, items, and recipes. 
 This can be accomplished entirely through a resource pack and server-side implementation, eliminating the requirement for any client-side mod installations.
-
-## How It Works
-Oraxen reads your configuration files and uses them to generate a Minecraft resource pack that will then be uploaded to a resource pack server which then sends the pack to players joining your server.
 
 ## Purchasing
 Oraxen can be purchased on <Highlight color="#FFA500" to="https://www.spigotmc.org/resources/oraxen.72448">**Spigot**</Highlight> and <Highlight color="#1877F2" to="https://builtbybit.com/resources/16594">**BuiltByBit**</Highlight>.
@@ -32,3 +29,26 @@ Oraxen has ViaVersion support, for that please read the documentation <Highlight
 ## Installation
 Drag and drop the `.jar` file into your server's `/plugins` folder and restart your server.<br />
 On servers <Tooltip trigger={<code>&lt;1.21.2</code>}>Below `1.21.2`.</Tooltip>, also install <Highlight color="#1877F2" to="https://modrinth.com/plugin/packetevents/versions?l=paper">**PacketEvents**</Highlight>.
+
+## Walkthrough
+
+<Tabs items={["Items"]}>
+<Tabs.Tab>
+
+### 1. Start with the items overview
+
+Read the [items overview](./configuration/items/index.mdx) to learn where item files go and how to define an item ID and a vanilla base material.
+
+### 2. Choose what to customize
+
+Decide what your item should do and how it should look. Then read the pages that match what you want to make.
+
+- [Properties](./configuration/items/data/properties.mdx) for a display name, lore, enchantments, or item flags.
+- [Components](./configuration/items/data/components.mdx) for vanilla behavior such as food effects, durability, stack size, or cooldowns.
+- [Appearance](./configuration/items/appearance.mdx) for a custom texture or model.
+- [Behavior and mechanics](./configuration/items/behavior/index.mdx) for Oraxen behavior such as placing a custom block or a piece of furniture.
+
+For example, a custom snack could use properties for its name, components to make it edible, and appearance for its texture. It does not need a mechanic.
+
+</Tabs.Tab>
+</Tabs>
