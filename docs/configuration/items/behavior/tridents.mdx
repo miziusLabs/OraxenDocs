@@ -81,8 +81,12 @@ To customize the charging pose, use a separate charging model copied from the he
 ### Behavior
 The mechanic uses a normal trident projectile, so damage, durability, pickup, Loyalty, Channeling, and Riptide keep their vanilla behavior.
 
-  <img src="/assets/tridents/loyalty.gif" alt="Loyalty" width="650"/>
-  <img src="/assets/tridents/riptide.gif" alt="Riptide" width="650"/>
+  <video autoPlay loop muted playsInline disablePictureInPicture tabIndex={-1} style={{ pointerEvents: 'none' }} width="650" aria-label="Loyalty">
+    <source src="/assets/tridents/loyalty.mp4" type="video/mp4" />
+  </video>
+  <video autoPlay loop muted playsInline disablePictureInPicture tabIndex={-1} style={{ pointerEvents: 'none' }} width="650" aria-label="Riptide">
+    <source src="/assets/tridents/riptide.mp4" type="video/mp4" />
+  </video>
 
 ### Sounds
 Sounds can be vanilla sound identifiers or <Tooltip text="Sounds added through Oraxen or other resource packs.">custom sound identifiers</Tooltip>.
@@ -95,7 +99,7 @@ When a sound is not specified.
 ## Troubleshooting
 - If the model's tip extends far ahead of the projectile position, the tip can enter a wall before the projectile stops.
 
-  <img src="/assets/tridents/model-ahead-projectile.png" alt="Model ahead of projectile, tip extending through a wall." width="650"/>
+  <img src="/assets/tridents/model-ahead-projectile.webp" alt="Model ahead of projectile, tip extending through a wall." width="650"/>
 
   To reduce this, use a separate model for flight and move it backward along its shaft so its tip sits near the projectile position. This keeps the model's size and lets the shaft extend behind the collision point. Keep the tip pointing toward positive Y, and edit the file referenced by `appearance.thrown-model` rather than the handheld model.
 
