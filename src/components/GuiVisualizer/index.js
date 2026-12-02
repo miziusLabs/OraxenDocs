@@ -168,7 +168,7 @@ export default function GuiVisualizer() {
   const [position, setPosition] = useState({x: 0, y: 0});
   const [zoom, setZoom] = useState(3);
   const [opacity, setOpacity] = useState(80);
-  const [grid, setGrid] = useState(true);
+  const [grid, setGrid] = useState(false);
   const [glyph, setGlyph] = useState('my_custom_gui');
   const [path, setPath] = useState('gui/my_menu_texture');
   const [error, setError] = useState('');
