@@ -167,9 +167,10 @@ fieldset .help, .output .help { margin: .5rem 0 0; }
   align-items: center;
   gap: .5rem;
   background: var(--ifm-color-primary);
-  color: var(--ifm-color-primary-contrast-foreground);
+  color: var(--ifm-background-color);
+  transition: opacity .15s ease;
 }
-.upload:hover { filter: brightness(.93); }
+.upload:hover { opacity: .9; }
 
 .preview {
   border-radius: 18px;
