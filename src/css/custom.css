@@ -186,6 +186,12 @@ details.alert {
   padding: .5rem 1rem;
 }
 details.alert > div > div { border-top: 0; margin-top: .5rem; padding-top: 0; }
+details.alert .theme-code-block pre,
+details.alert .theme-code-block [class*='codeBlockTitle'],
+.oraxen-tabs-card .theme-code-block pre,
+.oraxen-tabs-card .theme-code-block [class*='codeBlockTitle'] {
+  background-color: var(--oraxen-code-background) !important;
+}
 .file-tree summary { cursor: pointer; }
 details.alert > summary::before {
   background-color: var(--docusaurus-details-decoration-color);
@@ -268,8 +274,6 @@ summary[id]:hover .summary-link,
   width: 1.75rem;
   z-index: 1;
 }
-.oraxen-tab { background-color: var(--ifm-color-emphasis-100); border-radius: 8px; margin: 1rem 0; padding: 1rem; }
-.oraxen-tab[data-label]::before { content: attr(data-label); display: block; font-weight: 700; margin-bottom: .75rem; }
 .oraxen-tooltip {
   cursor: help;
   display: inline-block;
@@ -487,9 +491,12 @@ table tbody tr { transition: background-color .15s ease; }
 table tbody tr:hover { background-color: var(--oraxen-hover); }
 hr { height: 1px; }
 .tabs { border: 0; }
-.tabs__item { border: 0; border-radius: 6px; transition: background-color .15s ease, color .15s ease; }
-.tabs__item:hover { background-color: var(--oraxen-hover); }
-.tabs__item--active { background-color: var(--ifm-color-emphasis-200); color: var(--ifm-font-color-base); }
+.oraxen-tabs-card { background-color: var(--ifm-color-emphasis-100); border-radius: 8px; margin: 1rem 0; padding: 1rem; }
+.oraxen-tabs-switch { background-color: var(--ifm-background-color); border-radius: 8px; display: inline-grid; grid-template-columns: repeat(var(--tab-count), 1fr); margin-bottom: .75rem; padding: 2px; position: relative; }
+.oraxen-tabs-thumb { background-color: var(--ifm-color-emphasis-200); border-radius: 6px; bottom: 2px; box-shadow: 0 1px 2px rgba(0, 0, 0, .2); left: 2px; position: absolute; top: 2px; transform: translateX(calc(var(--tab-index) * 100%)); transition: transform .25s cubic-bezier(.22, 1, .36, 1); width: calc((100% - 4px) / var(--tab-count)); }
+.oraxen-tabs-switch button { background: none; border: 0; border-radius: 6px; color: var(--ifm-color-emphasis-700); cursor: pointer; font-size: .8rem; font-weight: 600; padding: .25rem .9rem; position: relative; transition: color .2s ease; z-index: 1; }
+.oraxen-tabs-switch button:hover, .oraxen-tabs-switch button.is-active { color: var(--ifm-font-color-base); }
+.oraxen-tabs-card [role='tabpanel'] > :last-child { margin-bottom: 0; }
 .theme-code-block, .card, .alert { border: 0; box-shadow: none; }
 .theme-code-block [class*='buttonGroup'] button { transition: background-color .15s ease, opacity .15s ease; }
 .theme-code-block [class*='buttonGroup'] button:hover { background: var(--oraxen-hover); }

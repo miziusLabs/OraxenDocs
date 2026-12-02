@@ -1,4 +1,4 @@
-import React, {Children, cloneElement, isValidElement} from 'react';
+import React, {Children, isValidElement, useState} from 'react';
 import Admonition from '@theme/Admonition';
 import ThemeDetails from '@theme/Details';
 
@@ -63,16 +63,34 @@ export function Steps({children}) {
   return <div className="oraxen-steps">{children}</div>;
 }
 
-function Tab({children, label}) {
-  return <section className="oraxen-tab" data-label={label}>{children}</section>;
+function Tab({children}) {
+  return <>{children}</>;
 }
 
 export function Tabs({children, items = []}) {
+  const tabs = Children.toArray(children).filter(isValidElement);
+  const [active, setActive] = useState(0);
   return (
-    <div className="oraxen-tabs">
-      {Children.map(children, (child, index) =>
-        isValidElement(child) ? cloneElement(child, {label: items[index]}) : child,
-      )}
+    <div className="oraxen-tabs-card">
+      <div className="oraxen-tabs-switch" role="tablist" style={{'--tab-count': tabs.length, '--tab-index': active}}>
+        <span className="oraxen-tabs-thumb" aria-hidden="true" />
+        {tabs.map((_, index) => (
+          <button
+            key={items[index]}
+            type="button"
+            role="tab"
+            aria-selected={active === index}
+            className={active === index ? 'is-active' : ''}
+            onClick={() => setActive(index)}>
+            {items[index]}
+          </button>
+        ))}
+      </div>
+      {tabs.map((child, index) => (
+        <div key={items[index]} role="tabpanel" hidden={active !== index}>
+          {child}
+        </div>
+      ))}
     </div>
   );
 }

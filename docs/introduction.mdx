@@ -32,7 +32,7 @@ On servers <Tooltip text="Below 1.21.2."><code>&lt;1.21.2</code></Tooltip>, also
 
 ## Walkthrough
 
-<Tabs items={["Items"]}>
+<Tabs items={["Items", "Glyphs"]}>
 <Tabs.Tab>
 
 ### 1. Start with the items overview
@@ -49,6 +49,22 @@ Decide what your item should do and how it should look. Then read the pages that
 - [Behavior and mechanics](./configuration/items/behavior/index.mdx) for Oraxen behavior such as placing a custom block or a piece of furniture.
 
 For example, a custom snack could use properties for its name, components to make it edible, and appearance for its texture. It does not need a mechanic.
+
+</Tabs.Tab>
+<Tabs.Tab>
+
+### 1. Start with the glyphs overview
+
+Read the [glyphs overview](./configuration/glyphs/index.mdx) to learn where glyph files go and how to map a texture to a Unicode character.
+
+### 2. Choose what to display
+
+Decide where your glyph should appear and how it should be used.
+
+- [Glyphs overview](./configuration/glyphs/index.mdx) for emojis, rank icons, and chat placeholders, including `ascent`, `height`, and permissions.
+- [HUDs](./configuration/glyphs/huds.mdx) for custom images that stay on the player's screen.
+
+For example, a rank icon could use a small texture, a `char` for its character, and a chat placeholder so players can type it.
 
 </Tabs.Tab>
 </Tabs>

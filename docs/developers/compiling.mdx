@@ -3,7 +3,7 @@ title: "🔨 Compiling"
 description: "How to compile Oraxen from source."
 ---
 
-import { Callout, Tabs, Steps, Details, Table } from '@site/src/components/Compat'
+import { Callout, Tabs, Steps, Table } from '@site/src/components/Compat'
 
 # 🔨 Compiling (Developers)
 
@@ -32,26 +32,29 @@ cd OraxenPlugin
 ### Compile the project
 </Steps>
 
-<Details>
-<summary id="macos">`macOS / Linux`</summary>
+<Tabs items={["macOS / Linux", "PowerShell", "Windows Command Prompt"]}>
+<Tabs.Tab>
+
 ```bash
 ./gradlew build
 ```
-</Details>
 
-<Details>
-<summary id="macos">`Powershell`</summary>
+</Tabs.Tab>
+<Tabs.Tab>
+
 ```powershell
 ./gradlew build
 ```
-</Details>
 
-<Details>
-<summary id="macos">`Windows Command Prompt`</summary>
+</Tabs.Tab>
+<Tabs.Tab>
+
 ```batch
 gradlew build
 ```
-</Details>
+
+</Tabs.Tab>
+</Tabs>
 
 ## Limitations & Notes
 
