@@ -80,11 +80,6 @@ const config = {
     theme: {customCss: './src/css/custom.css'},
   }]],
   themeConfig: {
-    announcementBar: {
-      id: 'bedrockgen-support',
-      content: '<strong>NEW</strong>; Oraxen now supports Bedrock and Geyser through the <a href="/compatibility/bedrock/bedrockgen/">BedrockGen addon</a>.',
-      isCloseable: true,
-    },
     colorMode: {respectPrefersColorScheme: true},
     navbar: {
       title: 'Oraxen',
