@@ -232,7 +232,7 @@ export default function GuiVisualizer() {
       textAnchor="middle" dominantBaseline="central">{offset + index}</text>);
   }
 
-  return <div className={styles.tool}>
+  return <div className={`${styles.tool} skeleton-block`}>
     <div className={styles.preview} data-loaded={Boolean(texture)} onDragOver={(event) => event.preventDefault()}
       onDrop={(event) => {event.preventDefault(); loadTexture(event.dataTransfer.files[0]);}}>
       <div className={styles.toolbar}>
