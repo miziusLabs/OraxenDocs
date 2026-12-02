@@ -13,20 +13,19 @@
   }
 
   .rightSidebar {
-    align-self: flex-start;
+    container-type: inline-size;
     display: block;
-    /* Match the main container's bottom padding so the sticky sidebar does not
-       get pushed upward when the page reaches its scroll boundary. */
-    height: calc(100vh - 2rem);
-    position: sticky;
-    top: 0;
   }
 
   .rightSidebarViewport {
     display: flex;
     flex-direction: column;
-    height: 100%;
+    height: 100vh;
+    padding-bottom: 2rem;
     padding-top: 1rem;
+    position: fixed;
+    top: 0;
+    width: 100cqw;
   }
 
   .search {
