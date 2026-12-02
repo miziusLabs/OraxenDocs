@@ -9,6 +9,7 @@ const sidebars = {
       link: { type: "doc", id: "tools/index" },
       items: [
         "tools/guis",
+        "tools/ranks",
       ],
     },
     {

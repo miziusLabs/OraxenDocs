@@ -43,7 +43,7 @@ const constrainPosition = ({x, y}) => ({
   y: Math.max(-4083, Math.min(4109, y)),
 });
 
-function SelectField({label, value, values, format, onChange}) {
+export function SelectField({label, value, values, format, onChange}) {
   const id = useId();
   const root = useRef(null);
   const [open, setOpen] = useState(false);
