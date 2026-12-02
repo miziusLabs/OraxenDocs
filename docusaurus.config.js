@@ -18,6 +18,12 @@ const config = {
   favicon: 'favicon.ico',
   headTags: [
     {
+      tagName: 'script',
+      attributes: {},
+      innerHTML:
+        "(()=>{if(!document.fonts)return;const r=document.documentElement;r.classList.add('fonts-loading');const d=()=>{clearTimeout(t);r.classList.remove('fonts-loading')};const t=setTimeout(d,4000);document.addEventListener('DOMContentLoaded',()=>{document.body.getBoundingClientRect();document.fonts.ready.then(d,d)},{once:true})})()",
+    },
+    {
       tagName: 'link',
       attributes: {
         rel: 'icon',

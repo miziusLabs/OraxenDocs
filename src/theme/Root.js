@@ -19,13 +19,32 @@ function enhanceSummaryLinks() {
   if (target?.tagName === 'SUMMARY') target.parentElement.open = true;
 }
 
+function addMediaSkeletons() {
+  document.querySelectorAll('.markdown img:not([data-skeleton]), .markdown video:not([data-skeleton])').forEach((media) => {
+    media.dataset.skeleton = '';
+    const isVideo = media.tagName === 'VIDEO';
+    if (isVideo ? media.readyState >= 2 : media.complete) return;
+    media.classList.add('media-skeleton');
+    if (!media.hasAttribute('width') || !media.hasAttribute('height')) media.classList.add('media-skeleton--unsized');
+    const reveal = () => media.classList.remove('media-skeleton', 'media-skeleton--unsized');
+    media.addEventListener(isVideo ? 'loadeddata' : 'load', reveal, {once: true});
+    media.addEventListener('error', reveal, {once: true});
+    if (isVideo ? media.readyState >= 2 : media.complete) reveal();
+  });
+}
+
+function enhanceContent() {
+  enhanceSummaryLinks();
+  addMediaSkeletons();
+}
+
 export default function Root({children}) {
   const location = useLocation();
 
   useEffect(() => {
-    enhanceSummaryLinks();
+    enhanceContent();
 
-    const observer = new MutationObserver(enhanceSummaryLinks);
+    const observer = new MutationObserver(enhanceContent);
     observer.observe(document.body, {childList: true, subtree: true});
     return () => observer.disconnect();
   }, []);
