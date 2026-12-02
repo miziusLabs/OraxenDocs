@@ -37,7 +37,7 @@
   }
 
   :global([data-theme='dark']) .search {
-    --search-local-modal-background: #242424;
+    --search-local-modal-background: var(--oraxen-popover);
   }
 
   .search :global([class*='dropdownMenu']) {

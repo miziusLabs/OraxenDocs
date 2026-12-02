@@ -1,4 +1,15 @@
-import {themes as prismThemes} from 'prism-react-renderer';
+const labsTheme = ({background, plain, key, string, number, boolean, comment, punctuation}) => ({
+  plain: {backgroundColor: background, color: plain},
+  styles: [
+    {types: ['comment', 'prolog', 'doctype', 'cdata'], style: {color: comment, fontStyle: 'italic'}},
+    {types: ['punctuation', 'operator'], style: {color: punctuation}},
+    {types: ['atrule', 'property', 'key', 'attr-name', 'tag', 'selector', 'function', 'class-name'], style: {color: key}},
+    {types: ['string', 'char', 'attr-value', 'url', 'inserted'], style: {color: string}},
+    {types: ['number', 'constant', 'symbol', 'variable'], style: {color: number}},
+    {types: ['boolean', 'null', 'keyword', 'important', 'builtin'], style: {color: boolean}},
+    {types: ['deleted'], style: {color: '#d93636'}},
+  ],
+});
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -66,8 +77,6 @@ const config = {
     announcementBar: {
       id: 'bedrockgen-support',
       content: '<strong>NEW</strong>; Oraxen now supports Bedrock and Geyser through the <a href="/compatibility/bedrock/bedrockgen/">BedrockGen addon</a>.',
-      backgroundColor: '#e0f2fe',
-      textColor: '#0b2d35',
       isCloseable: true,
     },
     colorMode: {respectPrefersColorScheme: true},
@@ -77,8 +86,8 @@ const config = {
       items: [{type: 'search', position: 'right'}],
     },
     prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.oneDark,
+      theme: labsTheme({background: '#f3f3f3', plain: '#171717', key: '#2e7de9', string: '#587539', number: '#b15c00', boolean: '#9854f1', comment: '#8c8fa1', punctuation: '#737373'}),
+      darkTheme: labsTheme({background: '#1a1a1a', plain: '#ededed', key: '#7aa2f7', string: '#9ece6a', number: '#ff9e64', boolean: '#bb9af7', comment: '#6f737b', punctuation: '#8a8a8a'}),
       additionalLanguages: ['java', 'groovy', 'powershell', 'batch', 'yaml'],
     },
   },

@@ -148,7 +148,7 @@ fieldset .help, .output .help { margin: .5rem 0 0; }
 .chevron, .optionCheck { display: block; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .chevron { transition: transform 180ms ease; }
 .chevron[data-open='true'] { transform: rotate(180deg); }
-.selectMenu { position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 10; padding: .3rem; border-radius: 9px; background: var(--ifm-background-color); box-shadow: 0 8px 24px #0003; animation: menuEnter 160ms ease-out; }
+.selectMenu { position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 10; padding: .3rem; border-radius: 9px; background: var(--ifm-background-color); animation: menuEnter 160ms ease-out; }
 .selectMenu[hidden] { display: none; }
 .selectOption { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .5rem .6rem; border-radius: 5px; cursor: pointer; transition: background 120ms ease; }
 .selectOption[data-active='true'] { background: var(--ifm-color-emphasis-200); }
