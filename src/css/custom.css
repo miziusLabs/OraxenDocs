@@ -570,3 +570,15 @@ blockquote { background: var(--ifm-color-emphasis-100); border-radius: 8px; padd
     background: var(--skeleton) !important;
   }
 }
+:root {
+  --search-local-highlight-color: var(--ifm-font-color-base);
+  --search-local-hit-active-color: var(--ifm-font-color-base);
+  --search-local-muted-color: var(--ifm-color-content-secondary);
+  --search-local-hit-background: transparent;
+}
+.navbar__search-input { border-radius: 6px; }
+.navbar__search-input:focus { outline: 0; background-color: var(--ifm-color-emphasis-300); }
+.navbar__search .dropdownMenu, [class*='searchBar'] [class*='dropdownMenu'] { padding: .25rem; }
+[class*='searchBar'] [class*='dropdownMenu'] [class*='suggestion'] { border-radius: 6px; transition: background-color .15s ease; }
+[class*='searchBar'] [class*='dropdownMenu'] [class*='suggestion'][class*='cursor'] { background-color: var(--ifm-color-emphasis-300); }
+[class*='searchBar'] [class*='dropdownMenu'] [class*='suggestion'] mark { background: none; color: inherit; font-weight: 600; text-decoration: none; }
