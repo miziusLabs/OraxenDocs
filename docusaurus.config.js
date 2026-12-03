@@ -59,16 +59,7 @@ const config = {
   i18n: {defaultLocale: 'en', locales: ['en']},
   plugins: [
     './plugins/raw-docs',
-    ['@easyops-cn/docusaurus-search-local', {
-      docsRouteBasePath: '/',
-      indexBlog: false,
-      indexPages: false,
-      language: ['en'],
-      hashed: true,
-      searchBarPosition: 'right',
-      searchResultContextMaxLength: 100,
-      explicitSearchResultPath: true,
-    }],
+    './plugins/search',
   ],
   presets: [['classic', {
     docs: {

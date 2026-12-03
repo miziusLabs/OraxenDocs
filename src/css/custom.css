@@ -78,14 +78,6 @@
   height: .9rem;
   width: .9rem;
 }
-.oraxen-mobile-navbar {
-  --search-local-modal-shadow: none;
-  --search-local-hit-shadow: none;
-}
-.oraxen-mobile-navbar [class*='dropdownMenu'] {
-  border: 0;
-  box-shadow: none;
-}
 .oraxen-navbar-anchor {
   border: 0;
   box-shadow: none;
@@ -388,9 +380,6 @@ li > p:has(+ .oraxen-tooltip)::after {
   --oraxen-ping-color: #c9d2ff;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
-[data-theme='dark'] .oraxen-mobile-navbar {
-  --search-local-modal-background: var(--oraxen-popover);
-}
 [data-theme='dark'] .oraxen-callout--note,
 [data-theme='dark'] .oraxen-callout--info {
   --callout-bg: #123c46;
@@ -443,12 +432,6 @@ li > p:has(+ .oraxen-tooltip)::after {
   --ifm-dropdown-background-color: var(--oraxen-popover);
   --ifm-global-radius: 6px;
   --ifm-transition-fast: 150ms;
-  --search-local-modal-background: var(--oraxen-popover);
-  --search-local-modal-shadow: none;
-  --search-local-hit-shadow: none;
-  --search-local-hit-background: var(--ifm-color-emphasis-200);
-  --search-local-searchbox-background: var(--ifm-color-emphasis-200);
-  --search-local-searchbox-shadow: none;
 }
 .navbar {
   background-color: color-mix(in srgb, var(--ifm-background-color) 80%, transparent);
@@ -581,15 +564,5 @@ blockquote { background: var(--ifm-color-emphasis-100); border-radius: 8px; padd
     background: var(--skeleton) !important;
   }
 }
-:root {
-  --search-local-highlight-color: var(--ifm-font-color-base);
-  --search-local-hit-active-color: var(--ifm-font-color-base);
-  --search-local-muted-color: var(--ifm-color-content-secondary);
-  --search-local-hit-background: transparent;
-}
 .navbar__search-input { border-radius: 6px; }
 .navbar__search-input:focus { outline: 0; background-color: var(--ifm-color-emphasis-300); }
-.navbar__search .dropdownMenu, [class*='searchBar'] [class*='dropdownMenu'] { padding: .25rem; }
-[class*='searchBar'] [class*='dropdownMenu'] [class*='suggestion'] { border-radius: 6px; transition: background-color .15s ease; }
-[class*='searchBar'] [class*='dropdownMenu'] [class*='suggestion'][class*='cursor'] { background-color: var(--ifm-color-emphasis-300); }
-[class*='searchBar'] [class*='dropdownMenu'] [class*='suggestion'] mark { background: none; color: inherit; font-weight: 600; text-decoration: none; }
