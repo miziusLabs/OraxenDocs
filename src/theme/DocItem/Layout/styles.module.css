@@ -29,19 +29,8 @@
   }
 
   .search {
-    --search-local-hit-shadow: none;
-    --search-local-modal-shadow: none;
     flex: 0 0 auto;
     margin-bottom: 0.75rem;
-  }
-
-  :global([data-theme='dark']) .search {
-    --search-local-modal-background: var(--oraxen-popover);
-  }
-
-  .search :global([class*='dropdownMenu']) {
-    border: 0;
-    box-shadow: none;
   }
 
   .search :global(.navbar__search) {
