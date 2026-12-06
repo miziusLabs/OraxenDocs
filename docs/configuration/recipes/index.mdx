@@ -238,11 +238,13 @@ obsidian_mix:
 `result` - The cooked output item.<br />
 `cooking-time` - Cooking duration in ticks.<br />
 `experience` - Experience granted when the recipe completes.<br />
+`category` - Optional recipe book tab, either `food`, `blocks`, or `misc`. Defaults to `misc`.<br />
 
 ```yaml title="plugins/Oraxen/recipes/furnace.yml, blasting.yml, campfire.yml, or smoking.yml"
 amethyst:
   experience: 200
   cooking-time: 200
+  category: misc
   result:
     oraxen-item: amethyst
   input:
