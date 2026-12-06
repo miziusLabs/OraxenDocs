@@ -650,7 +650,8 @@ mechanics:
     disable_vanilla_interactions: false
     can_strip_logs: false
     piglins_ignore_when_equipped: false
-    compostable: false
+    compostable: true
+    compost_chance: 0.25
     allow_in_vanilla_recipes: true
     prevent_renaming: true
 ```
@@ -660,6 +661,7 @@ mechanics:
 `can_strip_logs` controls whether the item can strip logs.<br />
 `piglins_ignore_when_equipped` makes piglins ignore the player when the item is worn.<br />
 `compostable` controls whether the item can be composted.<br />
+`compost_chance` sets the chance from `0` to `1` that composting the item raises the composter level. It applies to items added by players and hoppers. Defaults to `0.65`.<br />
 `allow_in_vanilla_recipes` controls whether vanilla recipes can use the item.<br />
 `prevent_renaming` controls whether the item can be renamed.<br />
 
