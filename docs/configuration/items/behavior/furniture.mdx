@@ -180,6 +180,18 @@ plant:
         - model: stage3
 ```
 
+- Use `placements` to show a different item model depending on the surface the furniture is placed on. Valid surfaces are `floor`, `wall` and `roof`. The item, hitboxes and drops stay the same, and surfaces without an entry use the regular model. Requires Minecraft 1.21.2 or newer.
+
+```yaml
+lantern:
+  mechanics:
+    furniture:
+      placements:
+        floor: { item_model: "oraxen:lantern_floor" }
+        wall: { item_model: "oraxen:lantern_wall" }
+        roof: { item_model: "oraxen:lantern_hanging" }
+```
+
 ### Hitboxes
 
 - `barriers` add solid barrier hitboxes using
