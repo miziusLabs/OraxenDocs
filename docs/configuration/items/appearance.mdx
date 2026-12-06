@@ -179,13 +179,21 @@ my_item:
     <summary id="textures"><strong>🎨 `textures`</strong></summary>
 
 Texture layers for generated models (relative to `pack/textures/`, without `.png`).
-Accepts either an array (layer0, layer1, ...) or a named map.
+Accepts a single texture, an array (layer0, layer1, ...) or a named map. Array layers keep their order, including repeated textures.
+
+```yaml
+my_item:
+  pack:
+    textures: weapons/swords/ice_sword
+```
 
 ```yaml
 my_item:
   pack:
     textures:
-      - weapons/swords/ice_sword
+      - icons/base
+      - icons/glint
+      - icons/base
 ```
 
 ```yaml
