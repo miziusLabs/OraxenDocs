@@ -118,7 +118,7 @@ table:
         offset: { x: 0.0, y: 1.2, z: 0.0 } # Place the text above the furniture.
       properties: # Change how the furniture looks.
         display_transform: NONE # Item display transform applied to the model.
-        brightness: # Set the light used to display the furniture.
+        brightness: # Set the light used to display the furniture. Omit it to use the light of the surrounding blocks.
           block_light: 15 # Block light level used to render the furniture.
           sky_light: 0 # Sky light level used to render the furniture.
         scale: # Model scale along each axis.
@@ -130,7 +130,7 @@ table:
           y: 0 # Translation along the Y axis.
           z: 0 # Translation along the Z axis.
         tracking_rotation: FIXED # Keep the furniture facing one direction.
-        view_range: 1 # Adjust how far away players can see the furniture.
+        view_range: 1.0 # Adjust how far away players can see the furniture. Decimal values such as 0.5 are allowed.
         interpolation_duration: 0 # Duration in ticks used to interpolate display transformations.
         interpolation_delay: 0 # Delay in ticks before transformation interpolation begins.
         shadow_strength: 0 # Set how dark the shadow is.
