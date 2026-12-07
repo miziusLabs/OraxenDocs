@@ -1,0 +1,14 @@
+.canvas { display: block; margin: 0 auto; max-width: 100%; height: auto; image-rendering: pixelated; }
+.stage { display: grid; place-items: center; min-height: 10rem; padding: 1rem 1rem 2rem; }
+.presets { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0 1rem 1rem; justify-content: center; }
+.tool .presets button { padding: .35rem .7rem; border-radius: 999px; background: var(--ifm-color-emphasis-200); color: var(--ifm-color-content); font: inherit; font-size: .85rem; cursor: pointer; }
+.tool .presets button:hover { background: var(--ifm-color-emphasis-300); }
+.tool .presets button[aria-pressed='true'] { background: var(--ifm-color-primary); color: var(--ifm-background-color); }
+.colors { display: flex; gap: .75rem; }
+.colors label { flex: 1; }
+.tool .colors input[type='color'] { width: 100%; height: 2.2rem; padding: .2rem; border-radius: 8px; background: var(--ifm-color-emphasis-100); cursor: pointer; }
+.download { border: 0; cursor: pointer; font: inherit; }
+.icons { display: grid; grid-template-columns: repeat(3, 1fr); gap: .35rem; }
+.tool .icons button[role='radio'] { display: flex; flex-direction: column; align-items: center; gap: .2rem; padding: .45rem .25rem; border-radius: 8px; background: var(--ifm-color-emphasis-100); color: var(--ifm-color-content); font: inherit; font-size: .75rem; cursor: pointer; }
+.tool .icons button[role='radio']:hover { background: var(--ifm-color-emphasis-200); text-decoration: none; }
+.tool .icons button[role='radio'][aria-checked='true'] { background: var(--ifm-color-primary); color: var(--ifm-background-color); }

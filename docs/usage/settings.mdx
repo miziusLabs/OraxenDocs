@@ -226,7 +226,7 @@ pack:
   comment: "The content of this texture pack belongs to the owner of the Oraxen plugin."
 ```
 
-<code>pack.generation.generate</code> enables resource-pack generation.<br />
+<code>pack.generation.generate</code> enables resource-pack generation. Oraxen replaces each pack ZIP only after it builds successfully. If a ZIP fails to build, Oraxen keeps the previous ZIP and download URL and skips its upload. With <code>multi-version-packs</code> enabled, this applies to each version pack separately.<br />
 <code>pack.generation.unprotected-location</code> optionally writes an unprotected, unobfuscated ZIP after pack generation and before obfuscation. Oraxen does not upload or send this export to players. Relative paths use the server working folder, and Oraxen creates parent folders as needed. Keep the output outside <code>plugins/Oraxen/pack</code> so Oraxen does not import it on a later build.<br />
 <code>pack.generation.location</code> sets where Oraxen writes the generated resource-pack ZIP. Use an absolute path or a path relative to the server working folder. Leave it blank to use <code>plugins/Oraxen/pack/pack.zip</code>. Versioned packs are written next to the main ZIP.<br />
 <code>pack.generation.mcmeta</code> generates <code>pack.mcmeta</code> and overlay entries. Disable it to use the file in <code>plugins/Oraxen/pack</code> as supplied and manage overlays yourself.<br />
@@ -462,7 +462,7 @@ utils:
 <code>utils.hide.scoreboard.background</code> hides the scoreboard background on supported Minecraft versions.<br />
 <code>utils.hide.tablist.background</code> hides the tablist background on supported Minecraft versions.<br />
 <code>utils.recipes.reset</code> resets Oraxen recipes when the plugin reloads. With <code>true</code>, Oraxen removes a broken recipe until you fix it. With <code>false</code>, Oraxen keeps its last working version.<br />
-<code>utils.recipes.add-to-book</code> adds permitted recipes to player recipe books when players join and for online players after <code>/oraxen reload recipes</code>.<br />
+<code>utils.recipes.add-to-book</code> adds permitted recipes to player recipe books when players join and for online players after <code>/oraxen reload recipes</code>. Recipes with <code>unlock-on-join: false</code> are skipped.<br />
 <code>utils.armor-equip-event-bypass</code> lists blocks that do not trigger armor equipping when right-clicked.<br />
 <code>utils.display.shield</code>, <code>utils.display.bow</code>, and <code>utils.display.crossbow</code> set vanilla display transforms used by custom shields, bows, and crossbows.
 </Details>

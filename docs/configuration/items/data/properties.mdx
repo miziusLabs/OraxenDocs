@@ -229,6 +229,24 @@ myitem:
 </Details>
 
 <Details>
+<summary id="craft_remainder"><strong>🫙 `craft_remainder`</strong></summary>
+
+Returns an item for each use of this item in a crafting recipe. It replaces the vanilla remainder of the base material, such as the glass bottle of a honey bottle.<br />
+Remainders work in crafting tables, the inventory crafting grid, and crafters. The crafting grid keeps the remainder in the ingredient slot when that slot is empty. Otherwise the remainder goes to the player's inventory and drops when the inventory is full. Crafters dispense the remainder like the crafted item.<br />
+
+Choose the item like a [recipe result](/configuration/recipes#item-definitions), such as `oraxen:empty_jar` or `oraxen-item: empty_jar`. `amount` is the number returned per use and defaults to `1`.
+
+```yaml
+honey_jar:
+  craft_remainder: oraxen:empty_jar
+
+lava_cell:
+  craft_remainder:
+    minecraft-type: BUCKET
+```
+</Details>
+
+<Details>
 <summary id="glowing"><strong>✨ `glowing`</strong></summary>
 
 Gives the dropped item a colored outline on Minecraft `1.21.4+`.

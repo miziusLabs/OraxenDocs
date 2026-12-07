@@ -78,6 +78,7 @@ Recipe inputs and results support several item formats.
 `ecoitem-id` - Use an EcoItems item ID. <Highlight color="#2E8B57">**Optional compatibility**</Highlight><br />
 `amount` - Set a result stack size, a shapeless ingredient count, or the amount consumed by a cauldron, anvil, or grindstone recipe.<br />
 `permission` - Require a permission to use a shaped, shapeless, smithing, cauldron, anvil, or grindstone recipe. <Highlight color="#2E8B57">**Optional**</Highlight><br />
+`unlock-on-join` - Set to `false` to keep a shaped or shapeless recipe out of the recipes Oraxen adds to player recipe books. Players can still craft it. Defaults to `true`. <Highlight color="#2E8B57">**Optional**</Highlight><br />
 
 <Callout type="info">
   Oraxen creates the recipe files automatically on first load, except `disabled.yml`. You can add entries manually or generate them ingame with the recipe builder.
@@ -238,11 +239,13 @@ obsidian_mix:
 `result` - The cooked output item.<br />
 `cooking-time` - Cooking duration in ticks.<br />
 `experience` - Experience granted when the recipe completes.<br />
+`category` - Optional recipe book tab, either `food`, `blocks`, or `misc`. Defaults to `misc`.<br />
 
 ```yaml title="plugins/Oraxen/recipes/furnace.yml, blasting.yml, campfire.yml, or smoking.yml"
 amethyst:
   experience: 200
   cooking-time: 200
+  category: misc
   result:
     oraxen-item: amethyst
   input:

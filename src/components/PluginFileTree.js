@@ -20,5 +20,5 @@ function Branch({nodes}) {
 }
 
 export default function PluginFileTree({initialTreeData = []}) {
-  return <div className="file-tree"><Branch nodes={initialTreeData} /></div>;
+  return <div className="file-tree skeleton-block"><Branch nodes={initialTreeData} /></div>;
 }

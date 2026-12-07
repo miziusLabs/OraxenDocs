@@ -43,7 +43,7 @@ const constrainPosition = ({x, y}) => ({
   y: Math.max(-4083, Math.min(4109, y)),
 });
 
-function SelectField({label, value, values, format, onChange}) {
+export function SelectField({label, value, values, format, onChange}) {
   const id = useId();
   const root = useRef(null);
   const [open, setOpen] = useState(false);
@@ -168,7 +168,7 @@ export default function GuiVisualizer() {
   const [position, setPosition] = useState({x: 0, y: 0});
   const [zoom, setZoom] = useState(3);
   const [opacity, setOpacity] = useState(80);
-  const [grid, setGrid] = useState(true);
+  const [grid, setGrid] = useState(false);
   const [glyph, setGlyph] = useState('my_custom_gui');
   const [path, setPath] = useState('gui/my_menu_texture');
   const [error, setError] = useState('');
@@ -232,7 +232,7 @@ export default function GuiVisualizer() {
       textAnchor="middle" dominantBaseline="central">{offset + index}</text>);
   }
 
-  return <div className={styles.tool}>
+  return <div className={`${styles.tool} skeleton-block`}>
     <div className={styles.preview} data-loaded={Boolean(texture)} onDragOver={(event) => event.preventDefault()}
       onDrop={(event) => {event.preventDefault(); loadTexture(event.dataTransfer.files[0]);}}>
       <div className={styles.toolbar}>
