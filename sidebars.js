@@ -1,7 +1,12 @@
 /** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
 const sidebars = {
   docsSidebar: [
-    "introduction",
+    {
+      type: "category",
+      label: "📘 Introduction",
+      link: { type: "doc", id: "introduction" },
+      items: ["nexo-to-oraxen"],
+    },
     "faq",
     {
       type: "category",
