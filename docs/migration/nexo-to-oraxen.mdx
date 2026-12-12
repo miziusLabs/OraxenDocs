@@ -1,11 +1,12 @@
 ---
-title: "🚚 Nexo → Oraxen"
+title: "📦 Nexo → Oraxen"
+slug: /nexo-to-oraxen
 description: "Convert Nexo items, recipes and resource pack files into an Oraxen setup."
 ---
 
 import { Callout } from '@site/src/components/Compat'
 
-# 🚚 Nexo → Oraxen
+# 📦 Nexo → Oraxen
 
 ## Overview
 Oraxen can convert a copy of your Nexo configuration and resource pack. The converter writes the converted files to a separate folder so you can review them before importing them.
@@ -68,7 +69,7 @@ Oraxen reports how many files it converted and how many warnings it found. Open 
 ## Converted files
 
 ### Items
-The converter combines settings from multiple templates and expands item placeholders. It keeps the item ID and material. For example, an item with a single texture uses the following [appearance](./configuration/items/appearance.mdx) settings after conversion.
+The converter combines settings from multiple templates and expands item placeholders. It keeps the item ID and material. For example, an item with a single texture uses the following [appearance](../configuration/items/appearance.mdx) settings after conversion.
 
 ```yml title="Nexo/items/weapons.yml"
 forest_sword:
@@ -87,15 +88,15 @@ forest_sword:
 ```
 
 ### Blocks and furniture
-Oraxen assigns new variations to [custom blocks](./configuration/items/behavior/blocks.mdx) defined with `custom_block`. Check placement restrictions and drops on a test server.
+Oraxen assigns new variations to [custom blocks](../configuration/items/behavior/blocks.mdx) defined with `custom_block`. Check placement restrictions and drops on a test server.
 
-[Furniture](./configuration/items/behavior/furniture.mdx) settings include hitboxes, seats, beds, lights and storage. The converter moves supported click actions into events. Review commands that still refer to Nexo.
+[Furniture](../configuration/items/behavior/furniture.mdx) settings include hitboxes, seats, beds, lights and storage. The converter moves supported click actions into events. Review commands that still refer to Nexo.
 
 ### Glyphs
-[Glyphs](./configuration/glyphs/index.mdx) keep their characters, permissions and placeholders. Reference glyphs keep their source and index. GIF glyphs need a PNG sprite sheet and animation settings.
+[Glyphs](../configuration/glyphs/index.mdx) keep their characters, permissions and placeholders. Reference glyphs keep their source and index. GIF glyphs need a PNG sprite sheet and animation settings.
 
 ### Recipes
-Oraxen groups [recipes](./configuration/recipes/index.mdx) by type. For example, all files under `recipes/shaped/` contribute to `recipes/shaped.yml`. If two shaped recipes have the same ID, rename one before converting again.
+Oraxen groups [recipes](../configuration/recipes/index.mdx) by type. For example, all files under `recipes/shaped/` contribute to `recipes/shaped.yml`. If two shaped recipes have the same ID, rename one before converting again.
 
 ### Resource pack
 Namespaced assets stay in `pack/assets/`. The converter moves external packs into `pack/uploads/` and keeps ZIP files intact. Configure pack hosting separately because the converter skips credentials.
