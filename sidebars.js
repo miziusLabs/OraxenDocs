@@ -107,7 +107,14 @@ const sidebars = {
         "usage/commands",
         "usage/merging",
         "usage/hosting",
-        "usage/settings",
+        {
+          type: "category",
+          label: "⚙️ Settings",
+          link: { type: "doc", id: "usage/settings/index" },
+          items: [
+            "usage/settings/protection",
+          ],
+        },
       ],
     },
     {
