@@ -131,6 +131,7 @@ const sidebars = {
         "compatibility/executableitems",
         "compatibility/worldedit",
         "compatibility/mineresetlite",
+        "compatibility/texteffects",
         {
           type: "category",
           label: "🧱 Bedrock",
@@ -162,7 +163,6 @@ const sidebars = {
           label: "📂 Archives",
           link: { type: "doc", id: "compatibility/archives/index" },
           items: [
-            "compatibility/archives/texteffects/index",
             "compatibility/archives/bossshoppro",
             "compatibility/archives/cratereloaded",
             "compatibility/archives/trmenu",
