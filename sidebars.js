@@ -6,7 +6,7 @@ const sidebars = {
     {
       type: "category",
       label: "🚚 Migration",
-      items: ["migration/nexo-to-oraxen"],
+      items: ["migration/nexo"],
     },
     {
       type: "category",
