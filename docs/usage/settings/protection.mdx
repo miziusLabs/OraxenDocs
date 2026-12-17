@@ -38,6 +38,24 @@ Oraxen rewrites references in JSON files across models, item definitions, sounds
 If an atlas uses source types other than `single` or `directory`, Oraxen keeps texture paths readable so atlas lookups continue to work. Equipment textures under `entity/equipment/` and untracked vanilla models or sounds keep their original paths.
 </Details>
 
+## Replacement
+
+Replacement makes `.json` and `.mcmeta` files harder to read in the downloaded ZIP. It works with any path obfuscation setting and defaults to `false`.
+
+```yaml
+pack:
+  protection:
+    replacement: true
+```
+
+Oraxen writes each character in keys and string values as a Unicode escape. For example, a font provider with `{"chars":["0"],"height":40}` appears in the ZIP as follows.
+
+```json
+{"\u0063\u0068\u0061\u0072\u0073":["\u0030"],"\u0068\u0065\u0069\u0067\u0068\u0074":40}
+```
+
+Minecraft and other JSON readers decode these escapes automatically. Numbers, booleans and `null` keep their original form. Escaping strings increases the uncompressed file size and can increase the download size.
+
 ## Size spoofing
 
 Size spoofing makes the pack ZIP harder to open with regular zip tools, while Minecraft still loads it normally.
@@ -92,4 +110,4 @@ pack:
     unprotected-location: ""
 ```
 
-Oraxen writes this ZIP before path obfuscation, texture scrambling, and size spoofing run. Oraxen does not upload or send this file to players. Place the output path outside `plugins/Oraxen/pack` so Oraxen does not import it on a later build.
+Oraxen writes this ZIP before path obfuscation, texture scrambling, replacement, and size spoofing run. Oraxen does not upload or send this file to players. Place the output path outside `plugins/Oraxen/pack` so Oraxen does not import it on a later build.
